@@ -1,0 +1,19 @@
+# Frontend
+node_modules/
+dist/
+dist-ssr
+*.local
+
+# Backend
+__pycache__/
+backend/__pycache__/
+backend/services/__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+backend/server_log.txt
+
+# OS
+.DS_Store
+Thumbs.db
