@@ -1,19 +1,28 @@
-# Frontend
+# ── Frontend ───────────────────────────────
 node_modules/
 dist/
-dist-ssr
+dist-ssr/
 *.local
+.env
+frontend/.env
 
-# Backend
+# ── Backend ───────────────────────────────
 __pycache__/
-backend/__pycache__/
-backend/services/__pycache__/
 *.py[cod]
 *$py.class
+*.pyc
 venv/
 .env
+backend/.env
 backend/server_log.txt
+backend/server_log.txt.*
 
-# OS
+# ── IDEs / Editors ────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ────────────────────────────────────
 .DS_Store
 Thumbs.db
